@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dash-wam"
+version = "0.1.0"
+description = "DASH parallel sampling for Efficient-WAM on RoboTwin"
+requires-python = ">=3.10,<3.12"
+dependencies = ["numpy>=1.24,<2", "PyYAML>=6", "torch>=2.4", "Pillow>=10", "einops>=0.8", "huggingface-hub>=0.25"]
+
+[tool.setuptools.packages.find]
+include = ["dash_wam*", "tools*"]

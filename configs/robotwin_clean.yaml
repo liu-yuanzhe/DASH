@@ -1,0 +1,6 @@
+task_config: demo_clean
+tasks_file: configs/tasks_all.txt
+episodes_per_task: 100
+seed: 42
+instruction_type: unseen
+max_scene_attempts_per_episode: 100

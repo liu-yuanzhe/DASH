@@ -1,0 +1,9 @@
+task_config: demo_clean
+tasks: [lift_pot, place_empty_cup]
+scene_seed: 9000000
+seed_stride: 1000
+max_scene_attempts: 100
+noise_seed: 10042
+probe_seed: 20042
+probe_magnitude: 0.05
+safety_factor: 2.0

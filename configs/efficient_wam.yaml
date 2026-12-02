@@ -1,0 +1,12 @@
+num_steps: 10
+num_video_frames: 8
+video_height: 384
+video_width: 320
+action_horizon: 16
+action_dim: 14
+window_size: 5
+epsilon_action: 1.0
+max_rounds: 100
+warmup_queries: 1
+# Cache text embeddings only while the instruction is unchanged.
+cache_text: true

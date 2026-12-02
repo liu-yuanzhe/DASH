@@ -1,0 +1,11 @@
+# Relative paths are resolved against the DASH repository root.
+efficient_wam_root: third_party/Efficient-WAM
+robotwin_root: third_party/RoboTwin
+checkpoint: checkpoints/Efficient-WAM/Efficient-WAM_stage3.pt
+action_stats: checkpoints/Efficient-WAM/Efficient-WAM_action_stats.json
+wan_root: checkpoints/Wan2.2-TI2V-5B
+calibration_manifest: data/calibration/cases.json
+calibration_file: data/calibration/sensitivity.json
+output_root: outputs
+# Optional isolated warp-lang installation; leave empty for the active environment.
+warp_root: ""
