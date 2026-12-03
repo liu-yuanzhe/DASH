@@ -1,7 +1,11 @@
+# Accelerating World Action Models at Test Time via Parallel Sampling
+
 ## RoboTwin setup
 
 Use Linux with Python 3.10, NVIDIA GPUs, a compatible CUDA toolkit, and a working
-Vulkan renderer. Run the following from the repository root.
+Vulkan renderer. The [environment setup script](scripts/setup_environment.sh)
+creates `.venv` and installs DASH with PyTorch 2.7.1 (CUDA 12.6 build) and
+FlashAttention 2.8.3 by default. Run the following from the repository root.
 
 ```bash
 cp -n configs/paths.example.yaml configs/paths.yaml
@@ -36,7 +40,9 @@ and per-task results in `per_task.csv`.
 
 ## LIBERO-Plus
 
-Use an environment configured for [LIBERO-Plus](https://github.com/sylvestf/LIBERO-plus).
+Activate an environment with [LIBERO-Plus](https://github.com/sylvestf/LIBERO-plus),
+its simulator assets, and your policy adapter installed. The launcher uses
+`PYTHON_BIN` if set and otherwise runs `python` from the active environment.
 The evaluator reads all 10,030 classified variants across four suites and seven
 perturbation categories. It runs one episode per variant from initial state 0.
 
